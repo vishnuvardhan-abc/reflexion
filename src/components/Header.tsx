@@ -66,7 +66,6 @@ export function Header() {
           aria-label={open ? "Close menu" : "Open menu"}
           className="inline-flex size-11 shrink-0 items-center justify-center rounded-sm border border-border text-secondary lg:hidden"
         >
-          {open ? <Menu className="size-5 hidden" /> : null}
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
       </div>
