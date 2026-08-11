@@ -22,7 +22,7 @@ export const Route = createFileRoute("/contact")({
     ],
     links: [{ rel: "canonical", href: "/contact" }],
   }),
-  component: Contact;
+  component: Contact,
 });
 
 const schema = z.object({
