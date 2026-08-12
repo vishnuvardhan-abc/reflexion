@@ -17,8 +17,10 @@ export type Product = {
   detail: string;
   features: string[];
   applications: string[];
-  specs: { label: string; value: string }[];
   image: string;
+  /** Optional extra gallery images. Add more paths here and the detail page shows a gallery. */
+  images?: string[];
+
   alt: string;
 };
 
