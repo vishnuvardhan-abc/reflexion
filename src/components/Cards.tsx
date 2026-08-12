@@ -8,7 +8,11 @@ import { WhatsAppButton } from "./WhatsAppButton";
 export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="group flex h-full flex-col border border-border bg-card transition-colors hover:border-primary/60">
-      <div className="aspect-4/3 overflow-hidden bg-muted">
+      <Link
+        to="/products/$slug"
+        params={{ slug: product.slug }}
+        className="block aspect-4/3 overflow-hidden bg-muted"
+      >
         <img
           src={product.image}
           alt={product.alt}
@@ -17,23 +21,32 @@ export function ProductCard({ product }: { product: Product }) {
           height={750}
           className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
-      </div>
+      </Link>
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <p className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
           {product.category}
         </p>
-        <h3 className="mt-2 text-lg font-bold text-secondary">{product.name}</h3>
+        <h3 className="mt-2 text-lg font-bold text-secondary">
+          <Link
+            to="/products/$slug"
+            params={{ slug: product.slug }}
+            className="transition-colors hover:text-primary"
+          >
+            {product.name}
+          </Link>
+        </h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
           {product.short}
         </p>
         <div className="mt-5 flex flex-wrap gap-2">
           <Link
-            to="/products"
-            hash={product.slug}
+            to="/products/$slug"
+            params={{ slug: product.slug }}
             className="inline-flex items-center gap-2 rounded-sm bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground transition-colors hover:bg-brand-dark"
           >
             View Product <ArrowRight className="size-3.5" aria-hidden="true" />
           </Link>
+
           <WhatsAppButton
             size="sm"
             variant="outline"
