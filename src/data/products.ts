@@ -19,7 +19,10 @@ export type Product = {
   applications: string[];
   specs: { label: string; value: string }[];
   image: string;
+  /** Optional extra gallery images. Add more paths here and the detail page shows a gallery. */
+  images?: string[];
   alt: string;
+
 };
 
 export const products: Product[] = [

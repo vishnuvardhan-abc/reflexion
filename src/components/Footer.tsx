@@ -44,7 +44,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2.5 text-sm text-secondary-foreground/70">
             {products.slice(0, 5).map((p) => (
               <li key={p.slug}>
-                <Link to="/products" hash={p.slug} className="hover:text-primary">
+                <Link to="/products/$slug" params={{ slug: p.slug }} className="hover:text-primary">
                   {p.name}
                 </Link>
               </li>
