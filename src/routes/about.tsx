@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import facilityImg from "@/assets/facility.jpg";
+import facilityImg from "@/assets/facility.png";
+import facility2Img from "@/assets/facility-2.png";
 import corporateImg from "@/assets/industry-corporate.jpg";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CTASection } from "@/components/CTASection";
@@ -36,12 +37,12 @@ const personnel = [
   {
     name: "Mr. V. Rajan Kumar",
     role: "Managing Partner",
-    bio: "With extensive experience in architectural glass applications and project execution, Mr. Rajan Kumar has been instrumental in establishing Reflexion as a trusted partner for leading architects, builders and corporate clients.",
+    bio: "With 25 years of extensive experience in the glass industry, Mr. Rajan Kumar has worked with leading glass manufacturers, including Saint-Gobain, and has built a distinguished career spanning sales, customer relationships and business development. Having risen from a Sales Officer to National Sales Head, he brings deep, hands-on understanding of the glass industry, its products, applications and evolving customer needs. His strong ability to understand the customer’s perspective and translate it into the right glass solution enables him to consistently deliver value, build lasting relationships and earn customer trust. His industry expertise and customer-centric approach are a key strength in helping Reflexion deliver superior solutions and create a differentiated customer experience in today’s highly competitive market.",
   },
   {
     name: "Mr. Siddharth Gangal",
     role: "Partner",
-    bio: "Mr. Siddharth Gangal leads business development, customer relationships and strategic growth initiatives, helping expand Reflexion's presence across residential and commercial markets.",
+    bio: "A young entrepreneur with a strong passion for solving customer problems through technological and digital interventions, Mr. Siddharth Gangal brings a fresh, innovative and customer-centric approach to the business. He believes in putting himself in the customer’s shoes, understanding their needs and challenges, and developing cost-effective, practical and lasting solutions that create genuine value. His natural inquisitiveness and constant pursuit of new technologies, innovative applications and modern, trend-setting products keeps Reflexion at the forefront of the industry and helps the company stay ahead of the competition. He leads business development, customer relationships and strategic growth initiatives, further expanding Reflexion’s presence across residential and commercial markets while strengthening its commitment to innovation and an exceptional customer experience.",
   },
 ];
 
@@ -90,16 +91,16 @@ function About() {
               loading="lazy"
               width={1200}
               height={800}
-              className="w-full border border-border object-cover"
+              className=" h-[550px] w-full border border-border object-cover"
             />
-            <img
-              src={corporateImg}
+            {/* <img
+              src={facility2Img}
               alt="Architectural glass solutions installed in a corporate office"
               loading="lazy"
               width={1000}
               height={700}
               className="w-full border border-border object-cover"
-            />
+            /> */}
           </div>
         </div>
       </section>
@@ -110,21 +111,16 @@ function About() {
             <h2 className="text-xl font-bold text-secondary">Our Vision</h2>
             <span className="rule-accent mt-3" />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              To become India's most trusted and innovative glass solutions company by transforming
-              residential and commercial environments through design, quality and technology.
+              To be the most trusted name in innovative glass solutions, creating inspiring spaces through design excellence, craftsmanship, technology and an exceptional customer experience.
             </p>
           </div>
           <div className="border border-border bg-background p-7">
             <h2 className="text-xl font-bold text-secondary">Our Mission</h2>
             <span className="rule-accent mt-3" />
-            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              {mission.map((m) => (
-                <li key={m} className="flex gap-3">
-                  <span className="mt-2 size-1.5 shrink-0 bg-primary" aria-hidden="true" />
-                  <span>{m}</span>
-                </li>
-              ))}
-            </ul>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+              We transform spaces with high-quality, innovative and aesthetically superior glass solutions, delivered with precision, professionalism and reliability. We build lasting relationships based on trust and an exceptional customer experience, partnering closely with architects, designers, builders and customers. Through continuous improvement in our products, processes, technology and capabilities, we strive to create superior and lasting value for our customers and stakeholders.
+
+           </p>
           </div>
         </div>
       </section>
@@ -142,7 +138,7 @@ function About() {
               ["Custom Glass Design", "Designs developed with advanced processing and finishing techniques."],
               ["Saint-Gobain Materials", "Genuine Saint-Gobain lacquered glass as an authorized dealer."],
               ["End-to-End Execution", "From site measurement through fabrication to final installation."],
-              ["Installation & Service Team", "A dedicated team handles fitting and after-installation service."],
+              ["Installation & Service Team", "A dedicated team handles fitting and after sales -installation service."],
               ["Timely Project Management", "Professional project management for on-schedule execution."],
             ].map(([t, d]) => (
               <div key={t} className="bg-background p-6">

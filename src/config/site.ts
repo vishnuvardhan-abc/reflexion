@@ -31,7 +31,7 @@ export const site = {
 
   // --- WHATSAPP (single source of truth) ---
   // International format, digits only. Edit the number here only.
-  whatsappNumber: "919704182432",
+  whatsappNumber: "917330882240",
   whatsappDefaultMessage:
     "Hello Reflexion, I would like to know more about your glass products and solutions.",
 

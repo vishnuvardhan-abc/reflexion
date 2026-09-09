@@ -1,8 +1,9 @@
-/** INDUSTRIES SERVED — from the Reflexion company profile. Edit here. */
-import corporate from "@/assets/industry-corporate.jpg";
-import hospitality from "@/assets/industry-hospitality.jpg";
-import healthcare from "@/assets/industry-healthcare.jpg";
-import residential from "@/assets/industry-residential.jpg";
+/** INDUSTRIES SERVED — Reflexion */
+
+import corporate from "@/assets/corporate-offices.png";
+import commercial from "@/assets/commercial-buildings.png";
+import healthcare from "@/assets/healthcare-education.png";
+import residential from "@/assets/residential-projects.png";
 
 export type Industry = {
   name: string;
@@ -22,15 +23,17 @@ export const industries: Industry[] = [
     image: corporate,
     alt: "Architectural glass solutions in a corporate office by Reflexion",
   },
+
   {
     name: "Commercial Buildings & Retail Spaces",
     description:
       "Commercial developments and retail interiors where glass shapes the first impression.",
     application:
       "Glass ceilings, canopy works, decorative glass and feature wall cladding.",
-    image: hospitality,
-    alt: "Reflexion glass canopy and panelling at a commercial building entrance",
+    image: commercial,
+    alt: "Reflexion glass solutions for commercial buildings and retail spaces",
   },
+
   {
     name: "Healthcare & Educational Institutions",
     description:
@@ -38,8 +41,9 @@ export const industries: Industry[] = [
     application:
       "Glass partitions, magnetic writing boards for training rooms and hygienic wall panelling.",
     image: healthcare,
-    alt: "Glass partitions installed in a healthcare facility by Reflexion",
+    alt: "Glass partitions installed in healthcare and educational facilities",
   },
+
   {
     name: "Residential Projects & Interior Designers",
     description:
@@ -52,6 +56,7 @@ export const industries: Industry[] = [
 ];
 
 /** Full list exactly as stated in the company profile. */
+
 export const industryList = [
   "Corporate Offices",
   "Information Technology Parks",

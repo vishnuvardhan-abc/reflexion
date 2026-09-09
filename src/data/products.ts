@@ -26,6 +26,58 @@ export type Product = {
 };
 
 export const products: Product[] = [
+  
+ 
+  {
+    slug: "glass-partitions",
+    name: "Glass Partitions & Workstation Dividers",
+    category: "Commercial",
+    short:
+      "Modern office partition systems and workstation dividers for efficient workspaces.",
+    detail:
+      "Reflexion designs, fabricates and installs office glass partition systems and workstation dividers that open up floor plates while keeping acoustic and visual privacy where it matters.",
+    features: [
+      "Office partition systems",
+      "Workstation privacy dividers",
+      "End-to-end project execution",
+      "Dedicated installation team",
+    ],
+    applications: ["Corporate offices", "IT parks", "Co-working spaces", "Institutions"],
+    specs: [
+      { label: "System", value: "Partitions / workstation dividers" },
+      { label: "Glass options", value: "Clear, frosted, film-applied" },
+      { label: "Delivery", value: "Supply and installation" },
+      { label: "Sizing", value: "Project specific" },
+    ],
+    image: partition,
+    alt: "Reflexion glass partitions installed in a modern corporate office",
+  },
+  {
+    slug: "back-painted-wall-panelling",
+    name: "Back Painted Glass Wall Panelling",
+    category: "Commercial",
+    short:
+      "Premium wall cladding for offices, reception areas, conference rooms and executive cabins.",
+    detail:
+      "Back painted glass panelling gives reception walls, boardrooms and executive cabins a seamless, premium surface. Reflexion supplies and installs panelling using genuine Saint-Gobain lacquered glass.",
+    features: [
+      "Seamless premium wall cladding",
+      "Saint-Gobain lacquered glass",
+      "Wide colour selection",
+      "Professional installation",
+    ],
+    applications: ["Reception areas", "Conference rooms", "Executive cabins", "Feature walls"],
+    specs: [
+      { label: "Product", value: "Back painted / lacquered glass" },
+      { label: "Colours", value: "Saint-Gobain range" },
+      { label: "Sizing", value: "Cut to site dimensions" },
+      { label: "Delivery", value: "Supply and installation" },
+    ],
+    image: backpainted,
+    alt: "Back painted glass wall panelling in an office reception by Reflexion",
+  },
+
+ 
   {
     slug: "shower-cubicles",
     name: "Shower Cubicles",
@@ -99,54 +151,6 @@ export const products: Product[] = [
     alt: "Modular kitchen with lacquered glass shutters supplied by Reflexion",
   },
   {
-    slug: "glass-partitions",
-    name: "Glass Partitions & Workstation Dividers",
-    category: "Commercial",
-    short:
-      "Modern office partition systems and workstation dividers for efficient workspaces.",
-    detail:
-      "Reflexion designs, fabricates and installs office glass partition systems and workstation dividers that open up floor plates while keeping acoustic and visual privacy where it matters.",
-    features: [
-      "Office partition systems",
-      "Workstation privacy dividers",
-      "End-to-end project execution",
-      "Dedicated installation team",
-    ],
-    applications: ["Corporate offices", "IT parks", "Co-working spaces", "Institutions"],
-    specs: [
-      { label: "System", value: "Partitions / workstation dividers" },
-      { label: "Glass options", value: "Clear, frosted, film-applied" },
-      { label: "Delivery", value: "Supply and installation" },
-      { label: "Sizing", value: "Project specific" },
-    ],
-    image: partition,
-    alt: "Reflexion glass partitions installed in a modern corporate office",
-  },
-  {
-    slug: "back-painted-wall-panelling",
-    name: "Back Painted Glass Wall Panelling",
-    category: "Commercial",
-    short:
-      "Premium wall cladding for offices, reception areas, conference rooms and executive cabins.",
-    detail:
-      "Back painted glass panelling gives reception walls, boardrooms and executive cabins a seamless, premium surface. Reflexion supplies and installs panelling using genuine Saint-Gobain lacquered glass.",
-    features: [
-      "Seamless premium wall cladding",
-      "Saint-Gobain lacquered glass",
-      "Wide colour selection",
-      "Professional installation",
-    ],
-    applications: ["Reception areas", "Conference rooms", "Executive cabins", "Feature walls"],
-    specs: [
-      { label: "Product", value: "Back painted / lacquered glass" },
-      { label: "Colours", value: "Saint-Gobain range" },
-      { label: "Sizing", value: "Cut to site dimensions" },
-      { label: "Delivery", value: "Supply and installation" },
-    ],
-    image: backpainted,
-    alt: "Back painted glass wall panelling in an office reception by Reflexion",
-  },
-  {
     slug: "decorative-designer-glass",
     name: "Decorative & Designer Glass",
     category: "Residential",
@@ -170,6 +174,8 @@ export const products: Product[] = [
     image: decorative,
     alt: "Decorative textured designer glass panel produced by Reflexion",
   },
+
+
 ];
 
 export const otherCommercialSolutions = [
