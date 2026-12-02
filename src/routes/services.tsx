@@ -28,8 +28,8 @@ function Services() {
     <>
       <PageHero
         eyebrow="Services"
-        title="Reflexion Glass Manufacturing Services"
-        description="Specialized glass services delivered in-house — from custom decorative glass and LED mirror manufacturing to genuine Saint-Gobain lacquered glass and complete project execution."
+        title="From Glass to Finished Space."
+        description="Architectural Glass Services | Design, Fabrication & Installation"
       />
 
       <div className="section-y">
@@ -53,9 +53,11 @@ function Services() {
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
                 <h2 className="text-2xl font-bold text-secondary sm:text-3xl">{s.name}</h2>
                 <span className="rule-accent mt-4" />
-                <p className="mt-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  {s.detail}
-                </p>
+                <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  {s.detail.split("\n\n").map((paragraph, index) => (
+                    <p key={`${s.slug}-detail-${index}`}>{paragraph}</p>
+                  ))}
+                </div>
                 <h3 className="mt-6 text-sm font-bold tracking-[0.14em] text-secondary uppercase">
                   Applications
                 </h3>
@@ -83,7 +85,44 @@ function Services() {
         </div>
       </div>
 
-      <CTASection title="Need a custom glass service for your project?" />
+
+      <section className="w-full bg-primary py-20 px-6">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+
+          {/* CTA Content */}
+          <div className="max-w-3xl text-white">
+            <h2 className="text-3xl md:text-4xl font-bold mb-5">
+              Have a Glass Requirement? Let’s Work It Out.
+            </h2>
+
+            <p className="text-lg md:text-xl leading-relaxed text-white/90">
+              Share your brief, drawings or approximate dimensions.
+              We’ll discuss the application and the next steps with you.
+            </p>
+          </div>
+
+          {/* CTA Buttons */}
+          <div className="flex flex-wrap gap-4 shrink-0">
+            <a
+              href="/contact"
+              className="bg-[#17191C] text-white px-8 py-4 font-semibold hover:bg-black transition-colors"
+            >
+              Start a Project
+            </a>
+
+            <a
+              href="https://wa.me/917330882240"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-white text-white px-8 py-4 font-semibold hover:bg-white hover:text-primary transition-colors"
+            >
+              WhatsApp Us
+            </a>
+          </div>
+
+        </div>
+      </section>
+
     </>
   );
 }

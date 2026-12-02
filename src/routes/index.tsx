@@ -5,7 +5,7 @@ import facilityImg from "@/assets/facility.png";
 import { ActionLink } from "@/components/ActionButton";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ProductCard, ServiceCard, IndustryCard } from "@/components/Cards";
+import { ProductCard, ServiceCard, IndustryCard, ProjectCard } from "@/components/Cards";
 import { CTASection } from "@/components/CTASection";
 // import { TrustedClients } from "@/components/TrustedClients";
 import TrustedClients from "@/components/TrustedClients";
@@ -13,8 +13,20 @@ import StatsSection from "@/components/StatsSection";
 import { products } from "@/data/products";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
+import { projects } from "@/data/projects";
 import { site } from "@/config/site";
 import { useRef } from "react";
+
+
+
+import {
+  Users,
+  Palette,
+  Award,
+  Settings,
+  Building2,
+} from "lucide-react";
+
 
 
  
@@ -37,7 +49,7 @@ export const Route = createFileRoute("/")({
 });
 
 const strengths = [
-  { title: "19+ Years of Industry Experience", body: "Delivering glass solutions in Hyderabad since 2007." },
+  { title: "20+ Years of Industry Experience", body: "Delivering glass solutions in Hyderabad since 2007." },
   { title: "1700+ Completed Projects", body: "700+ residential and 1000+ commercial office projects." },
   { title: "Authorized Saint-Gobain Dealer", body: "Genuine Saint-Gobain lacquered glass, backed by technical expertise." },
   { title: "In-House Manufacturing", body: "Premium LED mirrors and decorative glass produced in our own facility." },
@@ -59,24 +71,21 @@ function Home() {
         />
         <div className="relative container-page py-16 md:py-28 lg:py-32">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-[0.22em] text-primary uppercase">
+            <p className="hero-eyebrow text-xs font-semibold tracking-[0.22em] text-primary uppercase">
               Reflexion · Since {site.since}
             </p>
-            <h1 className="mt-4 text-3xl leading-tight font-bold text-background sm:text-4xl lg:text-5xl">
-              Advanced Glass Solutions for Modern Spaces
+            <h1 className="hero-title mt-4 text-3xl leading-tight font-bold text-background sm:text-4xl lg:text-5xl">
+              Architectural Glass Crafted for Exceptional Spaces.
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-background/80">
-              Reflexion is one of Hyderabad's leading specialists in architectural and
-              interior glass solutions for residential, commercial and institutional
-              spaces — combining globally trusted materials with in-house manufacturing
-              and expert craftsmanship.
+            <p className="hero-text mt-5 max-w-xl text-base leading-relaxed text-background/80">
+              Reflexion is a Hyderabad-based architectural and interior glass solutions specialist established in 2007. We work with architects, interior designers, businesses, builders and homeowners to bring considered glass applications to life—from material selection and custom fabrication to delivery and installation.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <ActionLink to="/products" size="lg" withArrow className="w-full sm:w-auto">
-                View Products
+                Explore Our Glass Solutions
               </ActionLink>
               <ActionLink to="/contact" variant="outlineLight" size="lg" className="w-full sm:w-auto">
-                Contact Us
+                Start a Project
               </ActionLink>
               <WhatsAppButton
                 variant="outline"
@@ -126,8 +135,8 @@ function Home() {
           >
             <SectionHeading
               eyebrow="About Reflexion"
-              title="A trusted glass manufacturing and solutions partner"
-              description="Established in 2007, Reflexion has partnered with architects, interior designers, builders, contractors and corporate clients for nearly two decades to create functional, elegant and innovative glass installations."
+              title="Built on Glass. Driven by Precision."
+              description="Since 2007, Reflexion has helped shape residential, commercial and institutional spaces with architectural and interior glass solutions. We combine an understanding of materials and finishes with custom design, in-house capabilities and coordinated installation—so every element is considered from the first discussion to the final fit. "
             />
 
             <ul className="mt-6 space-y-3">
@@ -169,7 +178,7 @@ function Home() {
                   "aboutLinkReveal 1s cubic-bezier(0.22, 1, 0.36, 1) 2.4s forwards",
               }}
             >
-              Learn More
+              Get to Know Reflexion
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
@@ -310,8 +319,8 @@ function Home() {
 
           <SectionHeading
             eyebrow="Our Products"
-            title="Featured Reflexion glass products"
-            description="A selection of the residential and commercial glass products we design, fabricate and install."
+            title="Explore Our Glass Solutions"
+            description="Find the right glass application for your space, from practical everyday requirements to distinctive design features."
           />
 
           {/* PRODUCT CAROUSEL */}
@@ -348,7 +357,7 @@ function Home() {
 
       {/* new service section */}
 
-      <section className="section-y">
+      {/* <section className="section-y">
         <div className="container-page">
           <div className="services-heading-reveal">
             <SectionHeading
@@ -434,23 +443,152 @@ function Home() {
       }
     }
   `}</style>
+      </section> */}
+
+      {/* sidharth has given a documentation based on that new service */}
+
+
+      <section className="section-y">
+        <div className="container-page">
+          <div className="services-heading-reveal">
+            <SectionHeading
+              eyebrow="Our Services"
+              title="From Material to Installation, We Manage the Details"
+              description="A successful glass installation depends on more than the material. Our team coordinates requirements, measurements, design details, fabrication, delivery and fitting to help keep each project moving with clarity and care."
+            />
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {services.map((s, index) => (
+              <div
+                key={s.slug}
+                className="service-card-reveal"
+                style={{
+                  animationDelay: `${0.2 + index * 0.15}s`,
+                }}
+              >
+                <ServiceCard service={s} />
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 flex justify-center">
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 rounded-sm bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-brand-dark"
+            >
+              Explore Our Services
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+        </div>
+
+        <style>{`
+    .services-heading-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: servicesHeadingReveal 0.9s
+        cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+    }
+
+    .service-card-reveal {
+      opacity: 0;
+      transform: translateY(45px);
+      animation: serviceCardReveal 0.8s
+        cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .service-card-reveal > * {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .service-card-reveal:hover > * {
+      transform: translateY(-6px);
+    }
+
+    @keyframes servicesHeadingReveal {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes serviceCardReveal {
+      from { opacity: 0; transform: translateY(45px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .services-heading-reveal,
+      .service-card-reveal {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+
+      .service-card-reveal:hover > * {
+        transform: none;
+      }
+    }
+  `}</style>
       </section>
+
       
 
       {/* INDUSTRIES PREVIEW */}
+
       <section className="section-y bg-surface">
         <div className="container-page">
           <SectionHeading
             eyebrow="Industries We Serve"
-            title="Glass solutions across residential, commercial and institutional spaces"
+            title="Glass Solutions Across Industries"
           />
+
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {industries.map((i) => (
               <IndustryCard key={i.name} industry={i} />
             ))}
           </div>
+
+          <div className="mt-10">
+            <Link
+              to="/industries"
+              className="inline-flex items-center gap-2 border border-border bg-background px-5 py-3 text-sm font-semibold text-secondary transition-colors hover:border-primary hover:text-primary"
+            >
+              Explore Industries Served
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
         </div>
       </section>
+
+
+      {/* PROJECTS PREVIEW */}
+
+      <section className="section-y">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow="Our Projects"
+            title="Recent Glass Projects"
+            description="See how Reflexion glass products and solutions have been applied across real spaces, from offices and hotels to homes and retail interiors."
+          />
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {projects.slice(0, 4).map((project) => (
+              <ProjectCard key={project.slug} project={project} />
+            ))}
+          </div>
+
+          <div className="mt-10">
+            <Link
+              to="/projects"
+              className="inline-flex items-center gap-2 border border-border bg-background px-5 py-3 text-sm font-semibold text-secondary transition-colors hover:border-primary hover:text-primary"
+            >
+              Explore Our Projects
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
 
       {/* WHY CHOOSE */}
       {/* <section className="section-y">
@@ -469,165 +607,163 @@ function Home() {
 
       {/* above one is the old one */}
 
-      {/* why reflexion */}
+      {/* why reflexion new oneacoording to documentation */}
 
-      <section className="section-y overflow-hidden">
+
+
+      <section className="section-y overflow-hidden bg-[#F5F6F8]">
         <div className="container-page">
 
+          {/* Heading */}
           <div className="why-heading">
-            <SectionHeading
-              eyebrow="Why Reflexion"
-              title="The six pillars that define Reflexion"
-            />
+            <p className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
+              Why Choose Reflexion
+            </p>
+
+            <h2 className="mt-4 max-w-2xl text-3xl font-bold leading-tight text-secondary sm:text-4xl lg:text-5xl">
+              Why Designers Choose Reflexion
+            </h2>
           </div>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Cards */}
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
-                title: "Trust",
-                body: "The foundation of strong and lasting relationships with our customers and partners.",
+                icon: Users,
+                title: "Material Expertise",
+                body: "Support in selecting glass, finishes and applications for the space.",
               },
               {
-                title: "Customer Experience",
-                body: "Going beyond merely delivering a product to create a seamless, responsive and exceptional customer experience.",
+                icon: Palette,
+                title: "Custom Design Capability",
+                body: "Decorative glass and LED mirror options tailored to project requirements.",
               },
               {
-                title: "Quality & Design Excellence",
-                body: "The core of our offering, combining superior quality with thoughtful design to deliver glass solutions that stand out.",
+                icon: Award,
+                title: "Trusted Lacquered Glass",
+                body: "Saint-Gobain lacquered glass supplied in line with current authorisation.",
               },
               {
-                title: "Innovation & Technology",
-                body: "Embracing new technologies, applications and ideas to stay future-ready and deliver modern glass solutions.",
+                icon: Settings,
+                title: "Coordinated Execution",
+                body: "Measurement, fabrication, delivery and installation managed as a connected process.",
               },
               {
-                title: "Continuous Improvement",
-                body: "Building a culture of getting better every day through learning, innovation and constant refinement.",
+                icon: Building2,
+                title: "Residential & Commercial Experience",
+                body: "Solutions for homes, offices and professional environments.",
               },
-              {
-                title: "Value for Money",
-                body: "Delivering lasting value for money through quality products, dependable solutions and trusted service over decades.",
-              },
-            ].map((pillar, index) => (
-              <div
-                key={pillar.title}
-                className="reflexion-box group"
-                style={{
-                  animationDelay: `${index * 180}ms`,
-                }}
-              >
-                <h3 className="text-lg font-bold text-secondary transition-all duration-300 group-hover:translate-x-1 group-hover:text-primary">
-                  {pillar.title}
-                </h3>
+            ].map((item, index) => {
+              const Icon = item.icon;
 
-                <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                  {pillar.body}
-                </p>
+              return (
+                <article
+                  key={item.title}
+                  className="why-card group"
+                  style={{
+                    animationDelay: `${index * 150}ms`,
+                  }}
+                >
+                  <div className="flex size-14 items-center justify-center rounded-xl bg-red-100 text-primary transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+                    <Icon className="size-7" strokeWidth={2} />
+                  </div>
 
-                <span className="absolute bottom-5 right-6 text-4xl font-bold text-secondary/[0.05] transition-all duration-300 group-hover:text-primary/[0.12]">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-              </div>
-            ))}
+                  <h3 className="mt-7 text-xl font-bold text-secondary">
+                    {item.title}
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-6 text-muted-foreground">
+                    {item.body}
+                  </p>
+                </article>
+              );
+            })}
           </div>
+
+          {/* CTA */}
+          <div className="mt-12">
+            <Link
+              to="/about"
+              className="inline-flex items-center gap-2 text-base font-semibold text-primary transition-colors hover:text-brand-dark"
+            >
+              Why Reflexion
+              <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+
         </div>
 
         <style>{`
-    /* HEADING */
     .why-heading {
       opacity: 0;
       transform: translateY(25px);
-      animation: headingReveal 0.8s ease-out forwards;
+      animation: whyHeadingReveal 0.8s ease-out forwards;
     }
 
-    /* BOX */
-    .reflexion-box {
-      position: relative;
-      overflow: hidden;
-
-      min-height: 210px;
-      padding: 30px;
-
-      border: 1px solid hsl(var(--border));
+    .why-card {
+      min-height: 225px;
+      padding: 32px;
+      border: 1px solid #D9DDE2;
       border-radius: 14px;
+      background: #FFFFFF;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.06);
 
-      background: hsl(var(--background));
-
-      /* INITIAL STATE */
       opacity: 0;
-      transform: translateY(70px) scale(0.92);
+      transform: translateY(45px);
 
-      /* BOX ANIMATION */
-      animation: boxReveal 0.9s
-        cubic-bezier(0.22, 1, 0.36, 1)
-        forwards;
+      animation: whyCardReveal 0.8s
+        cubic-bezier(0.22, 1, 0.36, 1) forwards;
 
       transition:
-        transform 0.4s ease,
-        border-color 0.4s ease,
-        box-shadow 0.4s ease;
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
     }
 
-    /* HOVER */
-    .reflexion-box:hover {
-      transform: translateY(-7px) scale(1.01);
-      border-color: hsl(var(--primary));
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    .why-card:hover {
+      transform: translateY(-7px);
+      border-color: hsl(var(--primary) / 0.4);
+      box-shadow: 0 16px 35px rgba(0,0,0,0.10);
     }
 
-    /* HEADING ANIMATION */
-    @keyframes headingReveal {
-      0% {
-        opacity: 0;
-        transform: translateY(25px);
-      }
-
-      100% {
+    @keyframes whyHeadingReveal {
+      to {
         opacity: 1;
         transform: translateY(0);
       }
     }
 
-    /* BOX ANIMATION */
-    @keyframes boxReveal {
-      0% {
-        opacity: 0;
-        transform: translateY(70px) scale(0.92);
-      }
-
-      60% {
+    @keyframes whyCardReveal {
+      to {
         opacity: 1;
-        transform: translateY(-5px) scale(1.01);
-      }
-
-      100% {
-        opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: translateY(0);
       }
     }
 
-    /* MOBILE */
     @media (max-width: 640px) {
-      .reflexion-box {
+      .why-card {
         min-height: 190px;
         padding: 25px;
       }
     }
 
-    /* ACCESSIBILITY */
     @media (prefers-reduced-motion: reduce) {
       .why-heading,
-      .reflexion-box {
+      .why-card {
         animation: none;
         opacity: 1;
         transform: none;
       }
 
-      .reflexion-box:hover {
+      .why-card:hover {
         transform: none;
       }
     }
   `}</style>
       </section>
+
+
+      
       
 
 

@@ -109,7 +109,7 @@ function ProductDetail() {
               <p className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
                 {p.category} Glass Solutions
               </p>
-              <h1 className="mt-2 text-2xl font-bold text-secondary sm:text-3xl">{p.name}</h1>
+              <h1 className="hero-title mt-2 text-2xl font-bold text-secondary sm:text-3xl">{p.name}</h1>
               <span className="rule-accent mt-4" />
               <p className="mt-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
                 {p.short}

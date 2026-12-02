@@ -3,7 +3,7 @@ import statsImage from "@/assets/stats-glass.png";
 
 const stats = [
     {
-        value: 19,
+        value: 20,
         suffix: "+",
         label: "YEARS OF EXPERIENCE",
     },

@@ -234,6 +234,7 @@ function Contact() {
             </div>
 
             {/* GOOGLE MAP — BELOW CONTACT INFORMATION */}
+
             <div className="mt-8 overflow-hidden border border-border bg-muted">
               <iframe
                 title="Reflexion Glass location"
@@ -249,6 +250,26 @@ function Contact() {
                 referrerPolicy="strict-origin-when-cross-origin"
               />
             </div>
+
+            {/* hema address */}
+            
+            {/* <div className="mt-8 overflow-hidden border border-border bg-muted">
+              <iframe
+                title="IIFL Gold Loan location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d929035.8080444344!2d78.84948859269541!3d16.878101885912784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75d7bd0bfa91%3A0xe19c9598ba90604a!2sIIFL%20Gold%20Loan!5e1!3m2!1sen!2sin!4v1791579677113!5m2!1sen!2sin"
+                width="100%"
+                height="300"
+                style={{
+                  border: 0,
+                  display: "block",
+                }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div> */}
+            
+            
 
           </div>
           {/* RIGHT SIDE — ENQUIRY FORM */}

@@ -4,12 +4,14 @@ import { Menu, X, Phone } from "lucide-react";
 import { Logo } from "./Logo";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { site } from "@/config/site";
+import newlogo from "@/assets/logo.png";
 
 export const navItems = [
   { label: "Home", to: "/" },
   { label: "About Us", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Products", to: "/products" },
+  { label: "Projects", to: "/projects" },
   { label: "Industries Served", to: "/industries" },
   { label: "Contact", to: "/contact" },
 ];

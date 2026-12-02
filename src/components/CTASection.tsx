@@ -2,11 +2,13 @@ import { ActionLink } from "./ActionButton";
 import { WhatsAppButton } from "./WhatsAppButton";
 
 export function CTASection({
-  title = "Looking for reliable glass solutions?",
-  description = "Talk to the Reflexion team about your residential or commercial glass requirement — we handle measurement, fabrication and installation end to end.",
+  title = "Have a Project in Mind? Let’s Talk.",
+  description = "Tell us which product you are considering and where it will be used. Our team can discuss the available options and project requirements.",
+  primaryLabel = "Start a Project",
 }: {
   title?: string;
   description?: string;
+  primaryLabel?: string;
 }) {
   return (
     <section className="bg-primary text-primary-foreground">
@@ -19,7 +21,7 @@ export function CTASection({
         </div>
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
           <ActionLink to="/contact" variant="dark" size="lg" className="w-full sm:w-auto">
-            Contact Reflexion
+            {primaryLabel}  
           </ActionLink>
           <WhatsAppButton
             variant="outline"

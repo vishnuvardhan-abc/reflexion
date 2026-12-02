@@ -7,9 +7,12 @@ import { CTASection } from "@/components/CTASection";
 import { PageHero } from "@/components/PageHero";
 import { industryList } from "@/data/industries";
 
-const title = "About Reflexion | Glass Manufacturer in Hyderabad";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
+
+const title = "About Reflexion | Architectural Glass Specialists in Hyderabad";
 const description =
-  "Learn about Reflexion, a Hyderabad glass manufacturer and architectural glass specialist since 2007 — our vision, mission, manufacturing capabilities and quality commitment.";
+  " Learn about Reflexion, established in Hyderabad in 2007, delivering architectural and interior glass solutions for residential and commercial spaces.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -37,12 +40,12 @@ const personnel = [
   {
     name: "Mr. V. Rajan Kumar",
     role: "Managing Partner",
-    bio: "With 25 years of extensive experience in the glass industry, Mr. Rajan Kumar has worked with leading glass manufacturers, including Saint-Gobain, and has built a distinguished career spanning sales, customer relationships and business development. Having risen from a Sales Officer to National Sales Head, he brings deep, hands-on understanding of the glass industry, its products, applications and evolving customer needs. His strong ability to understand the customer’s perspective and translate it into the right glass solution enables him to consistently deliver value, build lasting relationships and earn customer trust. His industry expertise and customer-centric approach are a key strength in helping Reflexion deliver superior solutions and create a differentiated customer experience in today’s highly competitive market.",
+    bio: " With extensive experience in the glass industry, Rajan Kumar brings material knowledge, customer relationships and practical project understanding to Reflexion. His focus is on identifying suitable solutions, maintaining quality and building long-term client partnerships.",
   },
   {
     name: "Mr. Siddharth Gangal",
     role: "Partner",
-    bio: "A young entrepreneur with a strong passion for solving customer problems through technological and digital interventions, Mr. Siddharth Gangal brings a fresh, innovative and customer-centric approach to the business. He believes in putting himself in the customer’s shoes, understanding their needs and challenges, and developing cost-effective, practical and lasting solutions that create genuine value. His natural inquisitiveness and constant pursuit of new technologies, innovative applications and modern, trend-setting products keeps Reflexion at the forefront of the industry and helps the company stay ahead of the competition. He leads business development, customer relationships and strategic growth initiatives, further expanding Reflexion’s presence across residential and commercial markets while strengthening its commitment to innovation and an exceptional customer experience.",
+    bio: "Siddharth brings a design-led and customer-focused approach to the business, with an emphasis on developing practical glass solutions, strengthening client relationships and growing Reflexion’s residential and commercial work.",
   },
 ];
 
@@ -51,8 +54,8 @@ function About() {
     <>
       <PageHero
         eyebrow="About Us"
-        title="About Reflexion"
-        description="Premium architectural glass and interior glass solutions — transforming spaces through glass since 2007."
+        title="ABOUT REFLEXION"
+        description=" Thoughtful Glass Solutions. Built on Experience."
       />
 
       <section className="section-y">
@@ -61,27 +64,24 @@ function About() {
             <SectionHeading eyebrow="Company Overview" title="Nearly two decades of glass expertise" />
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
               <p>
-                Established in 2007, Reflexion is one of Hyderabad's leading specialists in
-                architectural and interior glass solutions for residential, commercial and
-                institutional spaces.
+                Established in 2007, Over the years, we have built our work around understanding the project, selecting the right materials and paying attention to the details that shape the final result. From residential interiors to commercial offices and institutional environments, we work to make glass a purposeful part of the space not simply a finishing material.
               </p>
               <p>
                 For nearly two decades, we have partnered with architects, interior designers,
                 builders, contractors and corporate clients to create functional, elegant and
                 innovative glass installations that enhance modern living and workspaces.
               </p>
+              
+              <p>
+                As an authorised dealer for Saint-Gobain lacquered glass, Reflexion offers access to established materials alongside custom decorative glass applications and LED mirrors manufactured in-house. Our team supports projects from initial discussions and measurements through fabrication, installation and handover.
+              </p>
+
               <p>
                 With a strong focus on quality, precision and customer satisfaction, Reflexion has
                 successfully completed over 700+ residential projects and 1000+ commercial office
                 projects, making us a trusted name in the industry.
               </p>
-              <p>
-                As an Authorized Saint-Gobain Dealer for Lacquered Glass, we combine globally
-                trusted materials with expert craftsmanship and in-house manufacturing capabilities
-                to deliver exceptional results. In addition to standard glass solutions, we
-                specialize in custom-designed decorative glass applications and premium LED mirrors
-                manufactured in-house.
-              </p>
+             
             </div>
           </div>
           <div className="grid gap-6">
@@ -111,35 +111,36 @@ function About() {
             <h2 className="text-xl font-bold text-secondary">Our Vision</h2>
             <span className="rule-accent mt-3" />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              To be the most trusted name in innovative glass solutions, creating inspiring spaces through design excellence, craftsmanship, technology and an exceptional customer experience.
+              To be a trusted name in architectural and interior glass solutions, recognised for thoughtful design, dependable execution and lasting client relationships.
             </p>
           </div>
           <div className="border border-border bg-background p-7">
             <h2 className="text-xl font-bold text-secondary">Our Mission</h2>
             <span className="rule-accent mt-3" />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              We transform spaces with high-quality, innovative and aesthetically superior glass solutions, delivered with precision, professionalism and reliability. We build lasting relationships based on trust and an exceptional customer experience, partnering closely with architects, designers, builders and customers. Through continuous improvement in our products, processes, technology and capabilities, we strive to create superior and lasting value for our customers and stakeholders.
+              To transform spaces through high-quality glass solutions, combining material knowledge, customisation and precise project execution. We aim to make every project easier for our clients through clear communication, dependable service and attention to detail.
 
            </p>
           </div>
         </div>
       </section>
 
-      <section className="section-y">
+      {/* <section className="section-y">
         <div className="container-page">
           <SectionHeading
             eyebrow="Capabilities"
-            title="Manufacturing capabilities & quality commitment"
+            title="Our capabilities & quality commitment"
             description="Every project is driven by our commitment to quality craftsmanship, innovative design, timely delivery and exceptional customer service."
           />
           <div className="mt-10 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {[
-              ["In-House Manufacturing", "Premium LED mirrors and custom decorative glass are produced in our own facility."],
-              ["Custom Glass Design", "Designs developed with advanced processing and finishing techniques."],
-              ["Saint-Gobain Materials", "Genuine Saint-Gobain lacquered glass as an authorized dealer."],
-              ["End-to-End Execution", "From site measurement through fabrication to final installation."],
-              ["Installation & Service Team", "A dedicated team handles fitting and after sales -installation service."],
-              ["Timely Project Management", "Professional project management for on-schedule execution."],
+              ["In-House LED Mirror Manufacturing", "Custom sizes, lighting and functional options."],
+              ["Custom Decorative Glass", "Printed, textured and other design-led applications developed around project requirements."],
+              ["Saint-Gobain Lacquered Glass", "Genuine products supplied in line with current authorisation."],
+              ["End-to-End Execution", "Support from site measurement and coordination through fabrication and final installation."],
+              ["Installation and Service", "A dedicated team for fitting and post-installation support."],
+              ["Project Coordination", "Clear communication and practical scheduling throughout the project."],
+              
             ].map(([t, d]) => (
               <div key={t} className="bg-background p-6">
                 <h3 className="text-base font-bold text-secondary">{t}</h3>
@@ -148,7 +149,48 @@ function About() {
             ))}
           </div>
         </div>
+      </section> */}
+
+      {/* new transition */}
+
+
+      <section className="section-y">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow="Capabilities"
+            title="Our capabilities & quality commitment"
+            description="Every project is driven by our commitment to quality craftsmanship, innovative design, timely delivery and exceptional customer service."
+          />
+
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ["In-House LED Mirror Manufacturing", "Custom sizes, lighting and functional options."],
+              ["Custom Decorative Glass", "Printed, textured and other design-led applications developed around project requirements."],
+              ["Saint-Gobain Lacquered Glass", "Genuine products supplied in line with current authorisation."],
+              ["End-to-End Execution", "Support from site measurement and coordination through fabrication and final installation."],
+              ["Installation and Service", "A dedicated team for fitting and post-installation support."],
+              ["Project Coordination", "Clear communication and practical scheduling throughout the project."],
+            ].map(([t, d]) => (
+              <div
+                key={t}
+                className="group rounded-2xl border border-border bg-background p-7
+          transition-all duration-300 ease-out
+          hover:-translate-y-1 hover:border-[#111111]
+          hover:bg-[#111111] hover:shadow-xl"
+              >
+                <h3 className="text-base font-bold text-secondary transition-colors duration-300 group-hover:text-white">
+                  {t}
+                </h3>
+
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-gray-300">
+                  {d}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
+
 
       <section className="section-y bg-surface">
         <div className="container-page">
@@ -165,9 +207,15 @@ function About() {
         </div>
       </section>
 
-      <section className="section-y">
+
+      {/* <section className="section-y">
         <div className="container-page">
-          <SectionHeading eyebrow="Clients & Sectors" title="Trusted across sectors" description="We work with corporations, institutions, architects, developers and interior design firms across the following sectors." />
+          <SectionHeading
+            eyebrow="Clients & Sectors"
+            title="Trusted across sectors"
+            description="We work with corporate teams, institutions, architects, developers and interior design firms across a range of environments."
+          />
+
           <ul className="mt-8 flex flex-wrap gap-3">
             {industryList.map((i) => (
               <li
@@ -178,10 +226,70 @@ function About() {
               </li>
             ))}
           </ul>
+
+          <div className="mt-10">
+            <Link
+              to="/industries"
+              className="inline-flex items-center gap-2 border border-border bg-background px-5 py-3 text-sm font-semibold text-secondary transition-colors hover:border-primary hover:text-primary"
+            >
+              Explore Industries Served
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+        </div>
+      </section> */}
+
+      
+
+      {/* new transition */}
+
+
+      <section className="section-y">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow="Clients & Sectors"
+            title="Trusted across sectors"
+            description="We work with corporate teams, institutions, architects, developers and interior design firms across a range of environments."
+          />
+
+          <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {industryList.map((i) => (
+              <li
+                key={i}
+                className="group flex items-center rounded-2xl border border-border bg-background px-6 py-5 text-sm font-semibold text-foreground
+          transition-all duration-300 ease-out
+          hover:-translate-y-1 hover:border-[#111111]
+          hover:bg-[#111111] hover:text-white hover:shadow-xl"
+              >
+                {i}
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-10">
+            <Link
+              to="/industries"
+              className="group inline-flex items-center gap-2 rounded-xl border border-border bg-background px-5 py-3 text-sm font-semibold text-secondary
+        transition-all duration-300 ease-out
+        hover:-translate-y-1 hover:border-[#111111]
+        hover:bg-[#111111] hover:text-white hover:shadow-lg"
+            >
+              Explore Industries Served
+              <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </Link>
+          </div>
         </div>
       </section>
 
-      <CTASection />
+
+
+      <CTASection
+        title="Looking for a Reliable Glass Partner?"
+        description="Tell us about your space, design intent or project requirement. We’ll help you explore the right glass solution."
+      />
+
+
+      
     </>
   );
 }

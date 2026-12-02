@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ProductCard } from "@/components/Cards";
 import { products, otherCommercialSolutions } from "@/data/products";
 
-const title = "Products | Reflexion Glass Products & Glass Solutions";
+const title = "Our Products | Glass Products, Designed for the Space They Serve.";
 const description =
   "Explore Reflexion glass products — shower cubicles, LED mirrors, kitchen and wardrobe glass shutters, office glass partitions, back painted wall panelling and decorative glass.";
 
@@ -48,9 +48,9 @@ function Products() {
   return (
     <>
       <PageHero
-        eyebrow="Products"
-        title="Reflexion Glass Products"
-        description="Residential and commercial glass products designed, fabricated and installed by Reflexion. Every product is made to measure for the space it serves."
+        eyebrow="Our Products"
+        title="Glass Products, Designed for the Space They Serve."
+        description="Explore residential and commercial glass products selected, customised or manufactured by Reflexion to suit the requirements of each space."
       />
 
       <div className="section-y">
@@ -69,20 +69,39 @@ function Products() {
             eyebrow="Also Available"
             title="Additional commercial glass solutions"
           />
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {otherCommercialSolutions.map((o) => (
-              <article key={o.name} className="border border-border bg-background p-6">
-                <h3 className="text-base font-bold text-secondary">{o.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {o.description}
-                </p>
-                <WhatsAppButton
-                  size="sm"
-                  variant="ghost"
-                  label="WhatsApp Enquiry"
-                  className="mt-4 px-0"
-                  message={`Hello Reflexion, I would like to enquire about ${o.name}.`}
-                />
+              <article
+                key={o.name}
+                className="group flex h-full flex-col overflow-hidden border border-border bg-background transition-shadow duration-300 hover:shadow-lg"
+              >
+                <div className="aspect-[4/3] w-full overflow-hidden bg-surface">
+                  <img
+                    src={o.image}
+                    alt={o.alt}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+
+                <div className="flex flex-1 flex-col p-6">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+                    Commercial
+                  </p>
+                  <h3 className="mt-2 text-lg font-bold text-secondary">
+                    {o.name}
+                  </h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
+                    {o.description}
+                  </p>
+                  <WhatsAppButton
+                    size="sm"
+                    variant="ghost"
+                    label="WhatsApp Enquiry"
+                    className="mt-4 self-start px-0"
+                    message={`Hello Reflexion, I would like to enquire about ${o.name}.`}
+                  />
+                </div>
               </article>
             ))}
           </div>

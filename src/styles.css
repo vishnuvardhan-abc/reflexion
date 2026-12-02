@@ -21,6 +21,7 @@
 @theme inline {
   --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-hero: "Sora", ui-sans-serif, system-ui, sans-serif;
   --color-surface: var(--surface);
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
@@ -166,6 +167,17 @@
     font-family: var(--font-display);
     letter-spacing: -0.015em;
   }
+}
+
+/* HERO BANNER TYPOGRAPHY — change these to update every page hero at once. */
+.hero-eyebrow,
+.hero-text {
+  font-family: var(--font-sans);
+}
+
+.hero-title {
+  font-family: var(--font-hero);
+  letter-spacing: -0.025em;
 }
 
 @utility container-page {

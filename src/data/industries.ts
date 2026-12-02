@@ -17,9 +17,9 @@ export const industries: Industry[] = [
   {
     name: "Corporate Offices & IT Parks",
     description:
-      "Workplaces that need open, collaborative floor plates without losing privacy or a premium finish.",
+      "Workspaces need a balance of openness, privacy and practicality. We provide glass applications that help teams create clear, contemporary and collaborative environments.",
     application:
-      "Glass partitions, workstation dividers, back painted wall panelling and magnetic writing boards.",
+      "Glass partitions • Workstation dividers • Lacquered glass wall panelling • Magnetic writing boards",
     image: corporate,
     alt: "Architectural glass solutions in a corporate office by Reflexion",
   },
@@ -27,9 +27,9 @@ export const industries: Industry[] = [
   {
     name: "Commercial Buildings & Retail Spaces",
     description:
-      "Commercial developments and retail interiors where glass shapes the first impression.",
+      "From customer-facing interiors to shared commercial areas, glass can help define spaces, introduce visual interest and support a polished finish.",
     application:
-      "Glass ceilings, canopy works, decorative glass and feature wall cladding.",
+      "Glass partitions • Feature walls • Decorative glass • Canopies and selected architectural applications",
     image: commercial,
     alt: "Reflexion glass solutions for commercial buildings and retail spaces",
   },
@@ -37,9 +37,9 @@ export const industries: Industry[] = [
   {
     name: "Healthcare & Educational Institutions",
     description:
-      "Hospitals, clinics and campuses that need durable, easy-to-maintain glass installations.",
+      "These environments require solutions that suit their daily use, maintenance needs and layout. We coordinate glass applications around the specific project brief.",
     application:
-      "Glass partitions, magnetic writing boards for training rooms and hygienic wall panelling.",
+      "Glass partitions • Writing boards • Wall panelling • Interior glazing",
     image: healthcare,
     alt: "Glass partitions installed in healthcare and educational facilities",
   },
@@ -47,9 +47,9 @@ export const industries: Industry[] = [
   {
     name: "Residential Projects & Interior Designers",
     description:
-      "Homes, developers, architects and interior designers looking for precise, design-led glass work.",
+      "We work with homeowners and design professionals to integrate glass into kitchens, wardrobes, bathrooms and feature areas with attention to finish and fit.",
     application:
-      "Shower cubicles, LED mirrors, kitchen and wardrobe shutters and decorative glass.",
+      "Shower enclosures • LED mirrors • Kitchen and wardrobe shutters • Decorative glass",
     image: residential,
     alt: "Reflexion glass products in a modern residential interior",
   },

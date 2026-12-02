@@ -3,6 +3,7 @@ import { ArrowRight, Sparkles, Lightbulb, Layers, HardHat } from "lucide-react";
 import type { Product } from "@/data/products";
 import type { Service } from "@/data/services";
 import type { Industry } from "@/data/industries";
+import type { Project } from "@/data/projects";
 import { WhatsAppButton } from "./WhatsAppButton";
 
 export function ProductCard({ product }: { product: Product }) {
@@ -98,5 +99,35 @@ export function IndustryCard({ industry }: { industry: Industry }) {
         </p>
       </div>
     </article>
+  );
+}
+
+export function ProjectCard({ project }: { project: Project }) {
+  return (
+    <Link
+      to="/projects/$slug"
+      params={{ slug: project.slug }}
+      className="group flex h-full flex-col border border-border bg-card transition-colors hover:border-primary/60"
+    >
+      <div className="aspect-16/10 overflow-hidden bg-muted">
+        <img
+          src={project.image}
+          alt={project.alt}
+          loading="lazy"
+          width={1000}
+          height={700}
+          className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        />
+      </div>
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
+        <p className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
+          {project.sector}
+        </p>
+        <h3 className="mt-2 text-base font-bold text-secondary">{project.name}</h3>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {project.summary}
+        </p>
+      </div>
+    </Link>
   );
 }

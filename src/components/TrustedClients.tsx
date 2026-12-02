@@ -13,6 +13,7 @@ import tata from "@/assets/client-logos/tata.png";
 import thub from "@/assets/client-logos/thub.png";
 import warnerbro from "@/assets/client-logos/warnerbro.png";
 import wellsfargo from "@/assets/client-logos/wellsfargo.png";
+import wb from "@/assets/client-logos/wb.png";
 
 const clientLogos = [
     { name: "Amazon", src: amazon },
@@ -26,8 +27,9 @@ const clientLogos = [
     { name: "Tablespace", src: tablespace },
     { name: "Tata", src: tata },
     { name: "T-Hub", src: thub },
-    { name: "Warner Bros.", src: warnerbro },
+    // { name: "Warner Bros.", src: warnerbro },
     { name: "Wells Fargo", src: wellsfargo },
+    { name: "wb", src: wb },
 ];
 
 const TrustedClients = () => {

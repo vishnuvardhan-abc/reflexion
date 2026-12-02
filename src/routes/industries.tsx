@@ -1,15 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight } from "lucide-react";
 
 import { CTASection } from "@/components/CTASection";
 import { industries, industryList } from "@/data/industries";
 
 import heroImage from "@/assets/industries-hero.png";
 
-const title = "Industries Served | Reflexion Glass Solutions for Industries";
+const title = "Industries Served | Commercial & Residential Glass Solutions | Reflexion";
 
 const description =
-  "Reflexion glass solutions for corporate offices, IT parks, commercial buildings, educational institutions, hospitality, healthcare, retail and residential projects.";
+  "Explore glass solutions for corporate offices, IT parks, commercial buildings, retail, healthcare, education, hospitality and residential interiors.";
 
 export const Route = createFileRoute("/industries")({
   head: () => ({
@@ -65,17 +64,16 @@ function Industries() {
               </span>
             </div>
 
-            <p className="text-xs font-semibold tracking-[0.22em] text-primary uppercase">
+            <p className="hero-eyebrow text-xs font-semibold tracking-[0.22em] text-primary uppercase">
               Industries Served
             </p>
 
-            <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              Industries We Serve
+            <h1 className="hero-title mt-3 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+              Glass Solutions Across Industries.
             </h1>
 
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-white/85 sm:text-base">
-              Trusted by businesses, architects, builders and institutions
-              for precision glass solutions across diverse environments.
+            <p className="hero-text mt-5 max-w-2xl text-sm leading-7 text-white/85 sm:text-base">
+              Every environment has different needs. Reflexion works with project teams to select and deliver architectural and interior glass solutions suited to the function, design and demands of each space.
             </p>
 
           </div>
@@ -140,14 +138,6 @@ function Industries() {
                       {industry.name}
                     </h3>
 
-                    {/* ARROW */}
-                    <span className="industry-card-arrow">
-                      <ArrowUpRight
-                        className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      />
-                    </span>
-
                   </div>
 
                   <p className="mt-4 text-sm leading-6 text-muted-foreground">
@@ -156,7 +146,7 @@ function Industries() {
 
                   <div className="mt-auto border-t border-border pt-4">
                     <p className="text-[11px] font-semibold tracking-[0.14em] text-primary uppercase">
-                      Glass Applications
+                      Relevant applications
                     </p>
 
                     <p className="mt-2 text-xs leading-5 text-muted-foreground">
@@ -182,7 +172,7 @@ function Industries() {
             </p>
 
             <h2 className="mt-3 text-2xl font-bold text-secondary sm:text-3xl">
-              Sectors we work with
+              Sectors We Work With
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-muted-foreground">
@@ -213,7 +203,11 @@ function Industries() {
         </div>
       </section>
 
-      <CTASection title="Working on a project in your sector?" />
+      <CTASection
+        title="Working on a Project in Your Sector?"
+        description="Tell us about the space, project stage and glass requirement. We'll help you identify suitable solutions and the next steps."
+        primaryLabel="Contact Reflexion"
+      />
 
       {/* ANIMATIONS */}
       <style>{`
@@ -237,35 +231,6 @@ function Industries() {
           transform: translateY(-5px);
           box-shadow:
             0 18px 40px rgba(0, 0, 0, 0.08);
-        }
-
-        .industry-card-arrow {
-          display: flex;
-          width: 38px;
-          height: 38px;
-
-          flex-shrink: 0;
-
-          align-items: center;
-          justify-content: center;
-
-          border: 1px solid hsl(var(--border));
-          border-radius: 9999px;
-
-          color: hsl(var(--secondary));
-
-          transition:
-            background-color 0.3s ease,
-            border-color 0.3s ease,
-            color 0.3s ease,
-            transform 0.3s ease;
-        }
-
-        .industry-card:hover .industry-card-arrow {
-          border-color: hsl(var(--primary));
-          background: hsl(var(--primary));
-          color: hsl(var(--primary-foreground));
-          transform: scale(1.05);
         }
 
         @keyframes industryCardReveal {

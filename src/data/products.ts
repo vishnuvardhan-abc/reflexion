@@ -26,14 +26,14 @@ export type Product = {
 };
 
 export const products: Product[] = [
-  
- 
+
+
   {
     slug: "glass-partitions",
     name: "Glass Partitions & Workstation Dividers",
     category: "Commercial",
     short:
-      "Modern office partition systems and workstation dividers for efficient workspaces.",
+      "Create defined, light-filled workspaces with glass partition systems and workstation dividers suited to the layout and use of the office.",
     detail:
       "Reflexion designs, fabricates and installs office glass partition systems and workstation dividers that open up floor plates while keeping acoustic and visual privacy where it matters.",
     features: [
@@ -53,11 +53,11 @@ export const products: Product[] = [
     alt: "Reflexion glass partitions installed in a modern corporate office",
   },
   {
-    slug: "back-painted-wall-panelling",
-    name: "Back Painted Glass Wall Panelling",
+    slug: "lacquered-glass-wall-panelling",
+    name: "Lacquered Glass Wall Panelling",
     category: "Commercial",
     short:
-      "Premium wall cladding for offices, reception areas, conference rooms and executive cabins.",
+      "Bring colour and a smooth, refined finish to feature walls, reception areas, offices and other interior spaces.",
     detail:
       "Back painted glass panelling gives reception walls, boardrooms and executive cabins a seamless, premium surface. Reflexion supplies and installs panelling using genuine Saint-Gobain lacquered glass.",
     features: [
@@ -77,13 +77,13 @@ export const products: Product[] = [
     alt: "Back painted glass wall panelling in an office reception by Reflexion",
   },
 
- 
+
   {
-    slug: "shower-cubicles",
-    name: "Shower Cubicles",
+    slug: "shower-enclosure",
+    name: "Shower Enclosure",
     category: "Residential",
     short:
-      "Elegant frameless and framed shower enclosures designed for modern bathrooms.",
+      "Complete the bathroom with clean-lined shower enclosures designed around the available space and preferred configuration.",
     detail:
       "Reflexion shower cubicles are fabricated and installed to suit your bathroom layout, combining toughened glass with precise hardware for a clean, durable enclosure. Every unit is measured on site and finished by our own installation team.",
     features: [
@@ -107,7 +107,7 @@ export const products: Product[] = [
     name: "LED Mirrors",
     category: "Residential",
     short:
-      "Premium custom-designed illuminated mirrors, manufactured in-house by Reflexion.",
+      "Add practical lighting and a considered focal point with custom LED mirrors made to suit the size and style of the space.",
     detail:
       "Reflexion designs and manufactures premium LED mirrors in-house, with customisation options for size, lighting and functionality. Each mirror is built to the dimensions and light profile a project requires.",
     features: [
@@ -131,7 +131,7 @@ export const products: Product[] = [
     name: "Kitchen & Wardrobe Glass Shutters",
     category: "Residential",
     short:
-      "Contemporary lacquered and decorative glass shutters for modular kitchens and wardrobes.",
+      "Create a contemporary finish for kitchens and wardrobes with glass shutter options coordinated to the interior design.",
     detail:
       "As an Authorized Saint-Gobain Dealer for Lacquered Glass, Reflexion supplies and fits contemporary glass shutters for modular kitchens and wardrobes — durable, easy to maintain and available in a wide range of finishes.",
     features: [
@@ -155,7 +155,7 @@ export const products: Product[] = [
     name: "Decorative & Designer Glass",
     category: "Residential",
     short:
-      "Customised printed, textured and artistic glass applications developed in-house.",
+      "Introduce texture, pattern or a distinctive visual feature through customised decorative glass applications.",
     detail:
       "Our decorative glass work covers printed, textured and artistic applications developed in-house using advanced processing and finishing techniques, tailored to each client's design intent.",
     features: [
@@ -178,20 +178,31 @@ export const products: Product[] = [
 
 ];
 
+/**
+ * Additional commercial solutions shown below the main product catalogue.
+ * These reuse the existing catalogue image imports as starter images.
+ * Replace them with dedicated images when those assets are available.
+ */
 export const otherCommercialSolutions = [
   {
     name: "Magnetic Writing Boards",
     description:
       "Glass writing surfaces ideal for meeting rooms, training centers and educational institutions.",
+    image: backpainted,
+    alt: "Glass surface suitable for a magnetic glass writing board",
   },
   {
     name: "Glass Ceilings",
     description:
-      "Architectural glass ceiling installations that enhance aesthetics and natural light.",
+      "Architectural glass ceiling applications planned around the design and site requirements",
+    image: decorative,  
+    alt: "Decorative architectural glass suitable for ceiling applications",
   },
   {
     name: "Canopy Works",
     description:
-      "Structural glass canopy systems for commercial and residential entrances.",
+      "Structural glass canopy systems for suitable commercial and residential entrances.",
+    image: partition,
+    alt: "Architectural glass installation representing a glass canopy solution",
   },
 ];
